@@ -1,0 +1,4 @@
+# Put one QDL record URL per line (Arabic or English page).
+# Example formats (replace with real item URLs):
+# https://www.qdl.qa/ar/archive/81055/vdc_100123456789.0x000001
+# https://www.qdl.qa/en/archive/81055/vdc_100123456789.0x000001
